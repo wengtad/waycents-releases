@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.3",
+  "version": "0.1.0-beta.4",
   "channel": "beta",
   "date": "2026-11-29",
-  "notes": "Chinese (Simplified and Traditional), new look and logo, command palette (Ctrl+K), better transactions table, hide amounts and auto-lock, bigger Clinks models, moomoo SG and DBS card CSV import.",
+  "notes": "Imports Trust Bank statement PDFs (card and savings). Fixes UOB statements whose opening balance is dated the day before.",
   "windows": {
-    "url": "https://github.com/wengtad/waycents-releases/releases/download/v0.1.0-beta.3/WayCents-0.1.0-beta.3-setup.exe",
-    "bytes": 32361192,
-    "sha256": "1b83d13103e80f8cd57559402b5dcf421375e859ef97672e823147a7afe7a514"
+    "url": "https://github.com/wengtad/waycents-releases/releases/download/v0.1.0-beta.4/WayCents-0.1.0-beta.4-setup.exe",
+    "bytes": 32387156,
+    "sha256": "d6befe863cdd812e4c3a4298aaee2417db955b7861c002c95f1012fa88d1a060"
   },
   "models": [
     {
