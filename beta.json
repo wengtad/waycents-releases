@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.2",
+  "version": "0.1.0-beta.3",
   "channel": "beta",
-  "date": "2026-11-27",
-  "notes": "Ask Clinks now explains net worth changes, your portfolio, upcoming bills and month vs month. Bank top-ups to your broker count as investing. Clearer message for picture-only PDFs.",
+  "date": "2026-11-29",
+  "notes": "Chinese (Simplified and Traditional), new look and logo, command palette (Ctrl+K), better transactions table, hide amounts and auto-lock, bigger Clinks models, moomoo SG and DBS card CSV import.",
   "windows": {
-    "url": "https://github.com/wengtad/waycents-releases/releases/download/v0.1.0-beta.2/WayCents-0.1.0-beta.2-setup.exe",
-    "bytes": 11495429,
-    "sha256": "ed3c9a931b15a1da8b48ca1de4957c3102844ea75ddbc1f3e5bd5728524bc402"
+    "url": "https://github.com/wengtad/waycents-releases/releases/download/v0.1.0-beta.3/WayCents-0.1.0-beta.3-setup.exe",
+    "bytes": 32361192,
+    "sha256": "1b83d13103e80f8cd57559402b5dcf421375e859ef97672e823147a7afe7a514"
   },
   "models": [
     {
@@ -16,6 +16,14 @@
       "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/main/Qwen3.5-2B-Q4_K_M.gguf",
       "bytes": 1280835840,
       "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+    },
+    {
+      "name": "Qwen3.5 4B",
+      "tier": "recommended",
+      "file": "Qwen3.5-4B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/main/Qwen3.5-4B-Q4_K_M.gguf",
+      "bytes": 2740937888,
+      "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
     },
     {
       "name": "Qwen3.5 9B",
