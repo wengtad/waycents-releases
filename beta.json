@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.6",
+  "version": "0.1.0-beta.7",
   "channel": "beta",
-  "date": "2026-12-01",
-  "notes": "Checks for updates shortly after opening and about once a day, never more than every 6 hours.",
+  "date": "2026-12-02",
+  "notes": "Open WayCents when you sign in (optional). Ask Clinks shows each holding's gain with dividends. Update check fix.",
   "windows": {
-    "url": "https://github.com/wengtad/waycents-releases/releases/download/v0.1.0-beta.6/WayCents-0.1.0-beta.6-setup.exe",
-    "bytes": 32482217,
-    "sha256": "e7b5f5b949d7d3176d2645945634a10d78caae8dd2c0478ea6de31ccf13a6f29"
+    "url": "https://github.com/wengtad/waycents-releases/releases/download/v0.1.0-beta.7/WayCents-0.1.0-beta.7-setup.exe",
+    "bytes": 32454461,
+    "sha256": "dd8fa8a6b73f08c225d3ccb24d87be5621b841f4db7968c5c9dbffcb8a5e35d2"
   },
   "models": [
     {
