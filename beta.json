@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.7",
+  "version": "0.1.0-beta.8",
   "channel": "beta",
-  "date": "2026-12-02",
-  "notes": "Open WayCents when you sign in (optional). Ask Clinks shows each holding's gain with dividends. Update check fix.",
+  "date": "2026-12-05",
+  "notes": "Safer updates, backups and imports. Changing your launch password now re-encrypts your data with a new key.",
   "windows": {
-    "url": "https://github.com/wengtad/waycents-releases/releases/download/v0.1.0-beta.7/WayCents-0.1.0-beta.7-setup.exe",
-    "bytes": 32454461,
-    "sha256": "dd8fa8a6b73f08c225d3ccb24d87be5621b841f4db7968c5c9dbffcb8a5e35d2"
+    "url": "https://github.com/wengtad/waycents-releases/releases/download/v0.1.0-beta.8/WayCents-0.1.0-beta.8-setup.exe",
+    "bytes": 32518867,
+    "sha256": "021ac06146271632576fac0b2ca21361372b0ad50a0057c905c051525b73b0f3"
   },
   "models": [
     {
