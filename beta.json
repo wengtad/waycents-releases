@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-beta.9",
+  "version": "0.1.0-beta.10",
   "channel": "beta",
-  "date": "2026-12-07",
-  "notes": "Goals screen. Downloaded updates now install when you quit WayCents, or the next time it opens.",
+  "date": "2026-12-10",
+  "notes": "Imports from Public Bank, RHB, CIMB and Standard Chartered Singapore. Fixed deposits with maturity reminders, and Ask Clinks can answer more.",
   "windows": {
-    "url": "https://github.com/wengtad/waycents-releases/releases/download/v0.1.0-beta.9/WayCents-0.1.0-beta.9-setup.exe",
-    "bytes": 32590674,
-    "sha256": "a09b7bced3b70af032cbf3fe11e8f88ac7b85bea01fbe01acae1cfe82c3a9472"
+    "url": "https://github.com/wengtad/waycents-releases/releases/download/v0.1.0-beta.10/WayCents-0.1.0-beta.10-setup.exe",
+    "bytes": 32722951,
+    "sha256": "cf3fa03cee8bff9a18d945a81fc0a34373f56aac5bdcc5c278ae5246c0fb8aff"
   },
   "models": [
     {
